@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MathMaster AI - Multi-Agent Mathematical Intelligence</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header id="navbarContainer" class="navbar"></header>
+
+  <div class="app-container">
+    <div id="drawerBackdrop" class="drawer-backdrop"></div>
+    <aside id="sidebarContainer" class="sidebar"></aside>
+
+    <main class="main-content">
+      <div id="workspaceContainer"></div>
+      <div id="agentsContainer"></div>
+
+      <div class="solution-grid">
+        <div id="solutionContainer"></div>
+        
+        <div class="visualizer-card" id="visualizerCard">
+          <div class="panel-title">
+            <span id="visualizerTitle">2D Interactive Function Grapher</span>
+            <div class="graph-controls" id="graphControls">
+              <button id="btnZoomIn" class="graph-btn" title="Zoom In">+</button>
+              <button id="btnZoomOut" class="graph-btn" title="Zoom Out">-</button>
+              <button id="btnResetView" class="graph-btn" title="Reset View">↺</button>
+            </div>
+          </div>
+          <canvas id="graphCanvas" width="600" height="320"></canvas>
+          <div id="matrixDashboard" class="matrix-dashboard-view hidden"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

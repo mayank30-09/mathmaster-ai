@@ -1,0 +1,21 @@
+{
+  "name": "mathmaster-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "katex": "^0.16.11",
+    "mathjs": "^15.2.0",
+    "nerdamer": "^1.1.13"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "vite": "^5.4.0"
+  }
+}
